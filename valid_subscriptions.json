@@ -2,99 +2,99 @@
   {
     "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray",
     "format": "base64",
-    "node_count": 7,
-    "content_hash": "e6f51ba5daf5b8db707df393c627dff502999c7a3793c1852910b27d8e4d092b",
-    "checked_at": "2026-11-30T11:09:54.889224+00:00"
+    "node_count": 6,
+    "content_hash": "e6a6f3da2a9f887d65d264f187baa103825842d134399a2d5f55655c88964669",
+    "checked_at": "2026-12-01T18:44:36.777837+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
     "format": "clash",
-    "node_count": 47,
-    "content_hash": "1bcf7cf6722c650678c74342aa8666c30bf93dda073866032dbad86185189f44",
-    "checked_at": "2026-11-30T11:09:54.932262+00:00"
+    "node_count": 53,
+    "content_hash": "8c18d3be0cc5bfb18094916c98e4f4122b7413f87f93d4159bbcf93166bdbec3",
+    "checked_at": "2026-12-01T18:44:36.925059+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/singBox.json",
     "format": "sing-box",
     "node_count": 29,
-    "content_hash": "5062a6947ca4ef85b4a010a804980bb7e550adc81377ef3674ca511c77f9aacb",
-    "checked_at": "2026-11-30T11:09:55.036769+00:00"
+    "content_hash": "918b8516104a6e71918c79bcb22d195d0f620b685dccc09a5d7ed6a5a7eaea36",
+    "checked_at": "2026-12-01T18:44:37.025171+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt",
     "format": "base64",
-    "node_count": 2965,
-    "content_hash": "9997df22dc2b75117c161e7eddd72123017266767c80473b7fdf190885ec0fc9",
-    "checked_at": "2026-11-30T11:09:55.309653+00:00"
+    "node_count": 2975,
+    "content_hash": "722069454734af00a160bad760190980d5faec19e2c49d53dea5f58c2e059ba8",
+    "checked_at": "2026-12-01T18:44:37.563861+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt",
     "format": "base64",
     "node_count": 100,
-    "content_hash": "d0493996dda4bc76f7e8e8e9a469c759b1950d0b8b042ecdbbd44418a60e2803",
-    "checked_at": "2026-11-30T11:09:55.318210+00:00"
+    "content_hash": "7b2d3b1705b72cec1777777699ad17e8be80866ff1f790eea71725997748b625",
+    "checked_at": "2026-12-01T18:44:37.654062+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
     "format": "plain",
-    "node_count": 8402,
-    "content_hash": "4ed90b4f4438786f381b3a298cbb13e05dd6fab37ea76a9ff727e167b32291a0",
-    "checked_at": "2026-11-30T11:09:55.541175+00:00"
+    "node_count": 8229,
+    "content_hash": "9efd82154eae60a4a706b78f6d385fe615ba14063fe0abd6289b52362eefa47d",
+    "checked_at": "2026-12-01T18:44:37.971665+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
     "format": "plain",
-    "node_count": 471,
-    "content_hash": "e6ac56b825141217913f0f19ddc0b963f33f62a3196608a45da2d98de29c31be",
-    "checked_at": "2026-11-30T11:09:55.600805+00:00"
+    "node_count": 474,
+    "content_hash": "4ea125bbc15ab9f9b9c2ce1bb8cf0f9fd172c9ddbd926e82508bd06565987e0c",
+    "checked_at": "2026-12-01T18:44:38.028657+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/dongchengjie/airport/main/subs/merged/tested_within.yaml",
     "format": "clash",
     "node_count": 1614,
     "content_hash": "9e3bac93c99cce3860565a8fe6a8ce72b7900315a078195262a708b05d604972",
-    "checked_at": "2026-11-30T11:09:56.731175+00:00"
+    "checked_at": "2026-12-01T18:44:39.492227+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
     "format": "base64",
-    "node_count": 366,
-    "content_hash": "0ad501b4127b65a286eacd489c8607144f431f04f39c3169c4e5fdc1bfa0a401",
-    "checked_at": "2026-11-30T11:09:56.740528+00:00"
+    "node_count": 331,
+    "content_hash": "a7a0f4a4d93c133862b1f5f8c66def485dcd3c7c21b2dd386d330cb2c2d0008d",
+    "checked_at": "2026-12-01T18:44:39.512838+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
     "format": "clash",
-    "node_count": 366,
-    "content_hash": "cd7610c733bb947f18b32d7e93622c5480bd4b1d2bf9196686b45bfe908be508",
-    "checked_at": "2026-11-30T11:09:57.056016+00:00"
+    "node_count": 331,
+    "content_hash": "fac8f14b4834ae3a8c6fc0324c61019c27690e54bb7ec0b899c10ac4e4ab1405",
+    "checked_at": "2026-12-01T18:44:39.903176+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt",
     "format": "plain",
     "node_count": 110,
     "content_hash": "fc9f403da7a5eaf2add552c1c2939927725f1c56743889670f4716c5e0aa4601",
-    "checked_at": "2026-11-30T11:09:57.144092+00:00"
+    "checked_at": "2026-12-01T18:44:40.098194+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/pawdroid/Free-servers/main/sub",
     "format": "base64",
     "node_count": 10,
-    "content_hash": "259bbddb7f163786b9b090b6e648dc534d5ab9769a5e4f08fdb33fdbfb35ded9",
-    "checked_at": "2026-11-30T11:09:57.151461+00:00"
+    "content_hash": "8da1386f27936759b2ac719dad040b628099545fb41febf34393d285f6aa23cf",
+    "checked_at": "2026-12-01T18:44:40.191672+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt",
     "format": "base64",
-    "node_count": 1008,
-    "content_hash": "7fab47280546053ea596b487542b63775b3ebb1381ed353b348e3b7d97f8e641",
-    "checked_at": "2026-11-30T11:09:57.235689+00:00"
+    "node_count": 1283,
+    "content_hash": "aa0e2db0d80c0d34b69bcdb2659e9aeec2de9f7f3f9c6662786f12542990a383",
+    "checked_at": "2026-12-01T18:44:40.381782+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
     "format": "clash",
-    "node_count": 375,
-    "content_hash": "25dc0fc352e2a9a1ba3e9a52b8ce86b256c5c78cb9fa96add10a1e9878c36f68",
-    "checked_at": "2026-11-30T11:09:57.540323+00:00"
+    "node_count": 396,
+    "content_hash": "3c65e84df56b1470d94b9be9a3431ed5d1b12e2503264e8443c8ef0a63fffc3d",
+    "checked_at": "2026-12-01T18:44:40.850540+00:00"
   }
 ]
