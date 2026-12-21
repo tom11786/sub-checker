@@ -4,97 +4,97 @@
     "format": "base64",
     "node_count": 58,
     "content_hash": "a5b8d953b5561b3ccfe5c00b66e80b2cdf1e52aca1594ca8d22a03571ffff303",
-    "checked_at": "2026-12-20T07:39:23.896485+00:00"
+    "checked_at": "2026-12-21T08:28:23.936813+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
     "format": "clash",
     "node_count": 499,
     "content_hash": "eba034e92f815552bf01a90669fca6bc14beb4e3c7a49cf1fe11c02f5d8f1e68",
-    "checked_at": "2026-12-20T07:39:24.102744+00:00"
+    "checked_at": "2026-12-21T08:28:24.259731+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/singBox.json",
     "format": "sing-box",
     "node_count": 191,
     "content_hash": "35f194610c96bae7feea0fa1b9fe557009a8a3574e75c880878fb3ef475f64ba",
-    "checked_at": "2026-12-20T07:39:24.115701+00:00"
+    "checked_at": "2026-12-21T08:28:24.401368+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt",
     "format": "base64",
-    "node_count": 2993,
-    "content_hash": "e7760c1f8b39a594b3aaf3b6cc4dc7bf0ced6a65836bf34baf532629893aab98",
-    "checked_at": "2026-12-20T07:39:24.291934+00:00"
+    "node_count": 2971,
+    "content_hash": "29af00644be939d09c78aaeef0324aea43d320bc7212aa781b6784cff84ed67e",
+    "checked_at": "2026-12-21T08:28:24.735644+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt",
     "format": "base64",
     "node_count": 100,
-    "content_hash": "0d8f2dbb51784017ceb17b3685c56a0926c3c5ca087e244a0e89fa25ed01b488",
-    "checked_at": "2026-12-20T07:39:24.387411+00:00"
+    "content_hash": "2af381754601ec08d2a39edaf0646df4b0c5aa950478abb8b54471a0bd5a8124",
+    "checked_at": "2026-12-21T08:28:24.848408+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt",
     "format": "plain",
-    "node_count": 8922,
-    "content_hash": "5d3d5cfb0ed4ea5db4c392d45f36dff8d2682b662f2e21feb248ee0b423bdb92",
-    "checked_at": "2026-12-20T07:39:24.548941+00:00"
+    "node_count": 8842,
+    "content_hash": "e5b848a6be1150b3c4a4c1a7ef15967db0669e78133b79c43851291d978c68b7",
+    "checked_at": "2026-12-21T08:28:25.010269+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
     "format": "plain",
-    "node_count": 488,
-    "content_hash": "e55c0a41c117bb3bf25ef410b95c9d6aedcb427f8b19b2fad8790d7b34218d4b",
-    "checked_at": "2026-12-20T07:39:24.601569+00:00"
+    "node_count": 471,
+    "content_hash": "2a3bb22d5df15b30238d3ce9bf4ce078cfb58ca7b5f543f068c6b6e80478ae5d",
+    "checked_at": "2026-12-21T08:28:25.027969+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/dongchengjie/airport/main/subs/merged/tested_within.yaml",
     "format": "clash",
     "node_count": 1614,
     "content_hash": "9e3bac93c99cce3860565a8fe6a8ce72b7900315a078195262a708b05d604972",
-    "checked_at": "2026-12-20T07:39:25.398178+00:00"
+    "checked_at": "2026-12-21T08:28:26.245661+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
     "format": "base64",
-    "node_count": 539,
-    "content_hash": "be057440e7494a44c652155c32d128d7f10154e084abf3ae21fc73d53e0c1d65",
-    "checked_at": "2026-12-20T07:39:25.413082+00:00"
+    "node_count": 4,
+    "content_hash": "2c6b39f445b03c4073dbe95bdee64fb098cf042b36c2c7e0497f2c0951f9ff7f",
+    "checked_at": "2026-12-21T08:28:26.259164+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
     "format": "clash",
-    "node_count": 539,
-    "content_hash": "20684f0b535b60c64cf01904bb0a88879c9d45ae35aed58c3b1585e18f60a9d5",
-    "checked_at": "2026-12-20T07:39:25.749522+00:00"
+    "node_count": 4,
+    "content_hash": "3d46aeb92851f8ae75f74e05d8ed6c29b247ee8bbd0c89f63babaf973c43d8da",
+    "checked_at": "2026-12-21T08:28:26.336231+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt",
     "format": "plain",
-    "node_count": 361,
-    "content_hash": "7de12e827ed753aa160a01b377550b216ea2b64cc254ad07f9edd4244322e630",
-    "checked_at": "2026-12-20T07:39:25.921552+00:00"
+    "node_count": 181,
+    "content_hash": "09b3453e250ae10cce240191715e1700b528a3526e497b29996a7fa38f78939d",
+    "checked_at": "2026-12-21T08:28:26.465009+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/pawdroid/Free-servers/main/sub",
     "format": "base64",
-    "node_count": 20,
-    "content_hash": "687fe9f1dc8b71d3121d1cbb2e6163fdd9ef4b17e2ea2b7b6012c31d143d8d79",
-    "checked_at": "2026-12-20T07:39:25.997766+00:00"
+    "node_count": 3,
+    "content_hash": "92ff0fe367ef2aec9b61b6bed2fc45b3456d87210dbd0bc4322bd9421bfe1084",
+    "checked_at": "2026-12-21T08:28:26.534638+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt",
     "format": "base64",
-    "node_count": 2481,
-    "content_hash": "286939f69d857e6914d9829a7ad1208c7b47f94f7d3cced92498819b6dada937",
-    "checked_at": "2026-12-20T07:39:26.022250+00:00"
+    "node_count": 2894,
+    "content_hash": "b65c0591f2352c27e513e2a77b4d1cc84f72d081c231163fc598df3e00fb68ac",
+    "checked_at": "2026-12-21T08:28:26.621423+00:00"
   },
   {
     "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
     "format": "clash",
-    "node_count": 443,
-    "content_hash": "44fcdab98842798ffa01d1c0bb3a361ebc889e47dd899f0d9f3c11b26e240e0d",
-    "checked_at": "2026-12-20T07:39:26.510790+00:00"
+    "node_count": 434,
+    "content_hash": "f95b4190420fb3a046e8f01c40c8801e5e10ea96ab03e862c9cdfde6b7042ef8",
+    "checked_at": "2026-12-21T08:28:27.214071+00:00"
   }
 ]
